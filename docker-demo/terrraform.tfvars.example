@@ -1,0 +1,6 @@
+network_name   = "app-network"
+db_name        = "appdb"
+db_user        = "appuser"
+db_password    = "supersecret123"  
+backend_port   = 5001
+frontend_port  = 8080
